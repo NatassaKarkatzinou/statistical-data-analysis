@@ -27,7 +27,7 @@ We compute it:
 ## Results
 
 <p align="center">
-  <img src="figures/binomial.png" width="70%">
+  <img src="images/binomial.png" width="70%">
 </p>
 
 For $P(X \le 3)$:
